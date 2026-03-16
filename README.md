@@ -77,4 +77,7 @@ The .NET application sends data to the Logic App using an HTTP POST request.
 ✔ Request stored in **Azure SQL Database**
 ✔ **Email notification** sent automatically
 
+<img src="images/logicapp-flow.png" width="600"/>
+<img src="images/design.png" width="600"/>
+
 

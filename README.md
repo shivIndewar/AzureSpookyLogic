@@ -81,4 +81,6 @@ The .NET application sends data to the Logic App using an HTTP POST request.
 
 <img src="logic app flow.png" width="600"/>
 
-
+Azure Logic App File Processing Pipeline (.NET + Blob + Dropbox)
+The system automatically uploads, categorizes, processes, and distributes files based on their type.
+<img src="image.png" width="600"/>
